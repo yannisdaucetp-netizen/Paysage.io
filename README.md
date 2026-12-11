@@ -8,7 +8,7 @@ Ouvrir `index.html` dans un navigateur. Le site est statique : aucune dépendanc
 
 ## Personnalisation avant publication
 
-- Dans `index.html`, remplacer `votre-email@exemple.fr` par l’adresse e-mail de contact de Yannis (dans le lien e-mail et la constante `CONTACT_EMAIL` du script).
+- Les coordonnées de Yannis sont indiquées dans `index.html` : téléphone `06 98 95 58 92` et adresse e-mail `yannis.dauce.tp@gmail.com`.
 - Compléter la localisation, les textes des projets et les informations sur les stages. Les projets affichés sont des exemples à personnaliser.
 - Remplacer les photos d’illustration chargées depuis Unsplash par des photos personnelles.
 - Ajuster la date affichée en pied de page, automatiquement mise à jour par le script.
